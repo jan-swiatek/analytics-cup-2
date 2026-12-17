@@ -1,0 +1,38 @@
+[project]
+name = "analytics_cup_2"
+version = "0.1.0"
+description = "This project aims to estimate players' orientation directly from tracking data, without need for additional body pose information."
+readme = "README.md"
+authors = [
+    { email = "jan.swiatek@amu.edu.pl" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jsonargparse[signatures]>=4.54.0",
+    "jupyter>=1.1.1",
+    "lightning[extra]>=2.6.6",
+    "matplotlib>=3.11.2",
+    "mplsoccer>=1.8.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "torch>=2.15.0",
+    "torch-geometric>=2.8.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
+
+[project.scripts]
+main = "analytics_cup_2.train:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.extra-build-dependencies]
+torch-sparse = ["torch"]
+
+[tool.ruff]
+line-length = 128
