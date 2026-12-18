@@ -25,7 +25,8 @@ dev = [
 ]
 
 [project.scripts]
-main = "analytics_cup_2.train:main"
+setup = "analytics_cup_2.setup:main"
+train = "analytics_cup_2.train:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]

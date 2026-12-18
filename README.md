@@ -21,7 +21,7 @@ Left panel shows model predictions, right movement vector baseline
 ## Setup
 
 1. Fetch dependencies with `uv sync`.
-2. Clone SkillCorner [open dataset](https://github.com/SkillCorner/opendata) and [body pose data](https://huggingface.co/datasets/SkillCorner/opendata-bodypose) to `data/raw` directory. Desired structure is following:
+2. Fetch data (SkillCorner [open dataset](https://github.com/SkillCorner/opendata) and [body pose data](https://huggingface.co/datasets/SkillCorner/opendata-bodypose)) with `uv run setup`. Desired structure is following:
 ```
 data/raw
 ├── aggregates
