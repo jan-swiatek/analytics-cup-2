@@ -8,9 +8,15 @@ Research has been conducted using [SkillCorner open dataset](https://github.com/
 
 ## Results
 
-Model outputs normalized, 2D orientation vectors, one per each player. 
+Model outputs normalized, 2D orientation vectors, one per each player. Mean Absolute Angular Error has been reduced when compared to movement vector baseline.
+
+![error](artifacts/evaluation/comparison-by_speed.png)
+
+Model estimates torso orientation more accurately than baseline, especially at lower speeds, e.g. during walking backwards.
 
 ![demo](artifacts/animations/1996435-walking-backwards-comparison.gif)
+
+Left panel shows model predictions, right movement vector baseline
 
 ## Setup
 
